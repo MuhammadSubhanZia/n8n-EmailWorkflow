@@ -1,0 +1,10 @@
+@"
+# Secrets
+.env
+Dockerfile
+credentials/
+
+# n8n
+/data/
+config.json
+"@ | Out-File -FilePath .gitignore -Encoding utf8
